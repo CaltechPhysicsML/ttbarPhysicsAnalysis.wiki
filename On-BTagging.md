@@ -6,6 +6,7 @@ Bit 1 = medium
 
 Bit 2 = tight
 
+
 Relevant source code/delphes card:
 
 https://github.com/delphes/delphes/blob/master/cards/CMS_PhaseII/CMS_PhaseII_Substructure_PIX4022_0PU.tcl#L1360-L1478
