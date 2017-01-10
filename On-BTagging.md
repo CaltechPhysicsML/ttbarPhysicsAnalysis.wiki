@@ -1,7 +1,9 @@
 Jet.BTag outputs values from 0 to 7, which when converted to binary reads as follows:
 
 Bit 0 = loose
+
 Bit 1 = medium
+
 Bit 2 = tight
 
 Relevant source code/delphes card:
